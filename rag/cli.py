@@ -2,7 +2,7 @@ import argparse
 import glob
 import sys
 
-from rag.answer import answer, best_facts, format_sources
+from rag.answer import answer, best_facts
 from rag.chunking import chunk_dir
 from rag.store import index
 
