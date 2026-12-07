@@ -24,12 +24,12 @@ Qwen3-4B (Q4_K_M) com llama.cpp, em CPU, k=4, temperatura 0.
 
 | Medida (regras automáticas) | Resultado |
 |---|---|
-| Cita um excerto que existe | 19/20 |
-| Cita o ficheiro esperado | 19/20 |
+| Cita um excerto que existe | 20/20 |
+| Cita o ficheiro esperado | 20/20 |
 | Recusa quando devia responder | 0/20 |
 | Recusa quando não há resposta | 5/5 |
 | Resposta vazia (só a citação) | 2/20 |
-| Tempo médio por resposta | 4,8 s |
+| Tempo médio por resposta | 4,7 s |
 
 ## Revisão à mão: o que as regras não apanham
 - **Uma resposta errada:** disse que é o Trataki que usa o orquestrador de agentes; é a Diane.

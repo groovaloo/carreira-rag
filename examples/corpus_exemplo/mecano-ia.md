@@ -12,7 +12,7 @@ A Sofia atende os clientes da oficina a qualquer hora, por texto ou por voz, e a
 - **Armazém e encomendas** consultados por MCP, com um programa de oficina de demonstração.
 
 ## Estado
-Testado ponta a ponta com um cliente-piloto real (uma oficina de detailing automóvel).
+Protótipo, desenvolvido a partir do caso de uma oficina de detailing automóvel.
 
 ## Tecnologias
 Python · python-telegram-bot · SQLite · OpenAI (texto, Whisper, TTS)
