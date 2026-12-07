@@ -1,0 +1,8 @@
+sentence-transformers
+chromadb
+pytest
+fastapi
+uvicorn[standard]
+prometheus-client
+httpx
+langgraph

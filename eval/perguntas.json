@@ -1,0 +1,122 @@
+[
+ {
+  "pergunta": "Que projeto é um servidor MCP para portais do Estado?",
+  "fonte": [
+   "trataki.md"
+  ]
+ },
+ {
+  "pergunta": "Como é que o login é feito nos portais, quem escreve a password?",
+  "fonte": [
+   "trataki.md"
+  ]
+ },
+ {
+  "pergunta": "Como se cifram os cookies de sessão por utilizador?",
+  "fonte": [
+   "trataki.md"
+  ]
+ },
+ {
+  "pergunta": "Que projeto automatiza o browser porque os sites não têm API?",
+  "fonte": [
+   "trataki.md"
+  ]
+ },
+ {
+  "pergunta": "Qual o projeto que é uma secretária virtual para oficinas automóveis?",
+  "fonte": [
+   "mecano-ia.md"
+  ]
+ },
+ {
+  "pergunta": "Que bot de Telegram atende clientes de uma oficina?",
+  "fonte": [
+   "mecano-ia.md"
+  ]
+ },
+ {
+  "pergunta": "Que planos comerciais existem para as oficinas?",
+  "fonte": [
+   "mecano-ia.md"
+  ]
+ },
+ {
+  "pergunta": "Que projeto foi testado com um cliente-piloto real?",
+  "fonte": [
+   "mecano-ia.md"
+  ]
+ },
+ {
+  "pergunta": "Em que línguas conversa a assistente com os clientes?",
+  "fonte": [
+   "mecano-ia.md"
+  ]
+ },
+ {
+  "pergunta": "Que projeto tem um ciclo de decisão ReAct?",
+  "fonte": [
+   "diane.md"
+  ]
+ },
+ {
+  "pergunta": "Que assistente pessoal gere email e calendário Google?",
+  "fonte": [
+   "diane.md"
+  ]
+ },
+ {
+  "pergunta": "Onde há memória de longo prazo e voz?",
+  "fonte": [
+   "diane.md"
+  ]
+ },
+ {
+  "pergunta": "Que projeto usa um orquestrador de agentes especializados?",
+  "fonte": [
+   "diane.md"
+  ]
+ },
+ {
+  "pergunta": "Há algum servidor escrito em TypeScript?",
+  "fonte": [
+   "carreira-rag-mcp.md"
+  ]
+ },
+ {
+  "pergunta": "Como é que um agente de IA pesquisa nos documentos indexados?",
+  "fonte": [
+   "carreira-rag-mcp.md"
+  ]
+ },
+ {
+  "pergunta": "Que projeto é uma blockchain?",
+  "fonte": [
+   "mmeco.md"
+  ]
+ },
+ {
+  "pergunta": "Que algoritmos de consenso são usados?",
+  "fonte": [
+   "mmeco.md"
+  ]
+ },
+ {
+  "pergunta": "Quem pode avaliar projetos e criar recompensas?",
+  "fonte": [
+   "mmeco.md"
+  ]
+ },
+ {
+  "pergunta": "Quando é que se pode encerrar uma votação?",
+  "fonte": [
+   "mmeco.md"
+  ]
+ },
+ {
+  "pergunta": "Onde é usada a linguagem Rust?",
+  "fonte": [
+   "mmeco.md"
+  ]
+ }
+]

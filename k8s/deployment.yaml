@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: carreira-rag, labels: {app: carreira-rag}}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: carreira-rag}}
+  template:
+    metadata: {labels: {app: carreira-rag}}
+    spec:
+      containers:
+        - name: rag
+          image: carreira-rag:local
+          imagePullPolicy: IfNotPresent
+          ports: [{containerPort: 8000}]
+          readinessProbe: {httpGet: {path: /health, port: 8000}, initialDelaySeconds: 20}
+          livenessProbe: {httpGet: {path: /health, port: 8000}, initialDelaySeconds: 40}
+          resources: {requests: {memory: 1Gi, cpu: 250m}, limits: {memory: 2Gi}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: carreira-rag}
+spec:
+  selector: {app: carreira-rag}
+  ports: [{port: 80, targetPort: 8000}]

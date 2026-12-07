@@ -1,0 +1,19 @@
+services:
+  rag:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]   # só este computador (sem autenticação)
+    volumes:
+      - dados:/data              # base vetorial e modelo ficam fora do contentor
+    restart: unless-stopped
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    ports: ["127.0.0.1:9090:9090"]
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    depends_on: [rag]
+  grafana:
+    image: grafana/grafana:11.3.0
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: [prometheus]
+volumes:
+  dados:

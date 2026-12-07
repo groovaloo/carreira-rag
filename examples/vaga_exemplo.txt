@@ -1,0 +1,1 @@
+AI Strategist (remote). We are looking for someone with hands-on experience building AI agents, integrating LLM APIs, retrieval-augmented generation and vector databases, Python, automation of business processes, and leading teams. Experience with multilingual content and customer-facing AI assistants is a plus.

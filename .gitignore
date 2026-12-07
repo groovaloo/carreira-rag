@@ -1,0 +1,21 @@
+.venv/
+data/
+chroma_db/
+__pycache__/
+.pytest_cache/
+.env
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl.bak
+terraform/carreira-rag-config
+terraform-aws/.terraform/
+terraform-aws/*.tfstate*
+
+# respostas geradas a partir de dados pessoais
+eval/respostas.json
+
+# registos do agente (contêm dados pessoais)
+traces/
